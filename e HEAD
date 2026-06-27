@@ -1,0 +1,538 @@
+* [33mcb1739e0[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/release/1.3.x[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m docs: add pull request template with explicit linter-fix checklist
+* [33m3a4c7399[m feat(cloudxr): OOB honors the versioned WebXR client URL (#650)
+* [33mbd39615b[m webxr: use versioned client URL
+* [33m4266544e[m camera_viz: add --mode override and fix setup pipefail bugs (#632)
+* [33m59a32c58[m docs(ecosystem): add Social Links section (Discord + WeChat)
+* [33m7c59db31[m ci: Only run sheets sync workflow on main repository (#665)
+* [33m23c24db3[m Document Python environment activation in quick start
+* [33m54f6e7ce[m camera recording with depthai 3.7.1 (#203)
+* [33m34c007df[m Improve error handling and retry logic for Kitmaker status polling (#596)
+* [33m704ad16b[m ROS: fix variable naming in node_parameters.py (#656)
+* [33m5a68a29a[m ROS: add oob teleop control hub and usb local parameters (#655)
+* [33m618398e7[m Remove oak build from windows ci. (#654)
+* [33mb868a3a2[m Use [[ instead of [ for conditional tests in shell scripts  (#653)
+* [33m66fe9a2f[m Specify os/linux on sonarqube-vulnerability-report (#647)
+* [33ma98f2c3e[m docs(quick-start): note to update headset firmware before connecting (#643)
+* [33m9925c076[m ROS: order hand topic poses left-right and include wrist (#631)
+* [33m4c242a71[m fix(build): inline async chunks into bundle.js for production (#633)
+* [33m5f8742aa[m ROS: Add a live test job for CloudXR runtime bring-up (#623)
+* [33m6208f585[m ROS: extract tensor group helpers from messages.py (#621)
+* [33m33f84e93[m Add OpenXR motion-controller haptic feedback (#566)
+* [33m5d862a96[m Specify os/linux for gitlab sonar ci (#628)
+* [33m1a6a1dc2[m Check Python verisons (#626)
+* [33m183b6c65[m feat(webclient): make CloudXR config URL-settable via a param registry (#591)
+* [33mdc85e8b7[m ROS: name MCAP fixture sample constants (#620)
+* [33m5d72b7d5[m build: enable ccache for ros2 sample build, replaces build dir caching (#619)
+* [33m672119f6[m ROS: publish head pose (#618)
+* [33m1e5f3aea[m Bump CloudXR Runtime SDK to 6.2.0 (#564)
+* [33m8d5d4f65[m Include oak and hand-reconstruction doc in rst (#599)
+* [33m4789e94c[m Rename GEAR presents in CloudXR.js (#613)
+* [33m330a1e47[m ROS: switch to CloudXRLauncher for CloudXR runtime (#609)
+* [33m8309bdd4[m Apply suggestion from @coderabbitai[bot]
+* [33mc9a95bc6[m docs: document nlopt wheel build for aarch64 (issue #452)
+* [33ma3d17323[m refactor: schema - colocate flatbuffer generation with the library (no ../), drop unused tensor_utils.h (#606)
+* [33m23a2a4b9[m refactor: manus - core owns header under inc/manus, drop ../inc and bare core/ prefix (#605)
+* [33mbb641f41[m refactor: plugins - own includes relative, plugin_utils INTERFACE, leaf plugins drop inc/ (#604)
+* [33m36e75b33[m refactor: core - pusherio exports inc/ via INTERFACE, own include made relative (#603)
+* [33m61e204f6[m Viz cmake rules conformance (#601)
+* [33ma4c6a70f[m feat(cmake): add comprehensive CMake structure documentation and rules (#600)
+* [33m447059ef[m feat(cloudxr): only print WebXR client URL when OOB is off
+* [33ma1bc9dd8[m feat(cloudxr): print matching WebXR client URL on startup
+* [33m44c47e38[m feat(webclient): add auto-refresh-on-session-end option
+* [33md3aff0a7[m restore(webclient): Client bump to use 6.2.0 SDK. (#555)
+* [33m96e4635f[m Add demo videos for full body tracker
+* [33m1f0ab7a1[m Haptikos hands plugin (#486)
+* [33mc280ed05[m ci: flip root /client/ redirect from ./main/ to ./stable/ (#560)
+* [33m322452cd[m Add controller and full-body MCAP replay examples
+* [33m2406ee93[m ROS: Extract node parameters into a separate module (#557)
+* [33ma5dec87c[m Add Isaac Lab to application picker (#561)
+* [33m0be0f6c0[m ci: publish per-tag web client and seed /client/stable/ (#556)
+* [33m08babf40[m ROS: Fix controller placeholder quaternion (#553)
+* [33m37d3345e[m bump gh actions versions (#545)
+* [33m3a223547[m revert(webclient): Revert client bump for CXR.js (#552)
+* [33me0d82508[m Port web client perf updates from cloudxr-js 6.2.0 (#530)
+* [33mb86d6c3d[m ROS: Refactor node (#523)
+* [33m1ff81a27[m ROS: verify topic data in integration tests (#549)
+* [33m461ff5cd[m deps: pin cmeel-urdfdom<5 and cmeel-tinyxml2<11 for pinocchio (#551)
+* [33m8b574063[m deps: bump @nvidia/cloudxr to 6.2.0 (#528)
+* [33m4f9c2a60[m ROS: Keep ROS time and other callbacks updated (#547)
+* [33m0411e728[m [TeleViz] Add E2E integration test with offscreen renderer for camera_viz (#542)
+* [33m3bdb119c[m Add 10-minute timeout to publish-wheel CI job (#543)
+* [33m30ca3f25[m Add frame-aligned MessageChannelTracker replay (#527)
+* [33m187e8ac6[m [TeleViz] Adds stereo quad layer support to camera_viz example (#536)
+* [33mda12dbca[m [TeleViz] Add stereoscopic quad layer to viz core module (#535)
+* [33m3bcb4fe2[m Manus: Improve Manus udev rule verification (#525)
+* [33m86058b6c[m Do not fail fast on push (#519)
+* [33mb8a0e39a[m Clear WebGL errors on startup (#537)
+* [33m0fb9beda[m [TeleViz] camera_viz/setup: venv-isolate Python deps (#533)
+* [33m42bdb2dd[m [TeleViz] QuadLayer mipmap generation (#532)
+* [33md1286098[m viz/python: expose required_extensions + get_oxr_handles for TeleopSession (#531)
+* [33mcb29f240[m [TeleViz] Add basic RTP-based camera streamer  (#518)
+* [33m85b00479[m ROS: Check that the poses are valid before using them (#529)
+* [33me62aa4e6[m Fix Manus build file (#524)
+* [33maa69a204[m ROS: apply Manus transform offset for controller teleop (#526)
+* [33me4c1aa06[m Fix Manus plugin failing to launch on auto-webrtc mode (#520)
+* [33m7e2b3b0b[m [TeleViz] Add camera modules, v4l2, oakd, zed based on camera_streamer (#517)
+* [33m5432b77f[m ci: dedicated wheel gate job to deal with fork PRs (#504)
+* [33m61484b2b[m Work around Manus API difference depending on platform
+* [33m1a78c816[m add required-environments platform constraints (#516)
+* [33med35be67[m examples/camera_viz: scaffold camera visualizer (#505)
+* [33me7c0b51d[m docs-preview: restore webxr client, tolerate missing artifact
+* [33m0a82f217[m ROS: Add Manus support to controller mode (#510)
+* [33m48fe4bdc[m Fix manus plugin for ARM
+* [33m7be7a76c[m ROS: add parameter to customize config and asset root (#507)
+* [33m4a9664c5[m Add a quick example for mcap record replay
+* [33m64c2baab[m [ROS2 Ref]: Skip implicit uv sync at container start to fix aarch64 nlopt (#506)
+* [33m54af6e1e[m [TeleViz] isaacteleop.viz Python bindings + array-interface tests (#502)
+* [33mfe0ee073[m python deps: drop viser from grounding stack
+* [33m27fb5736[m Revert "python deps: add viser to the grounding extra"
+* [33m7494856e[m Prioritize XDev hand tracker sources (#483)
+* [33m3cad7692[m python deps: add viser to the grounding extra
+* [33m277facb6[m Fix manus plugin build
+* [33mec3298fe[m docs-preview: stop publishing webxr client
+* [33mc8456d35[m docs(manus): more updates
+* [33m0415343e[m [TeleViz] Add XR session and xr compositing utils (#471)
+* [33ma775bee5[m Update Manus docs
+* [33mb6c86cfa[m Improve manus install scripts
+* [33m0e210811[m Hardening the Manus SDK
+* [33mcc1fcccd[m ROS: Make dex default retargeter for hand teleop
+* [33ma5aba768[m ROS: Add logic to download URDFs for Sharpa dex retargeter
+* [33m47db248b[m Revert "ci(ROS): disable hand_teleop as it require V2D"
+* [33mcc7a895f[m ci(ROS): disable hand_teleop as it require V2D
+* [33mdb2052bd[m cmake: make git optional when in CI
+* [33m8af49130[m fix(cmake): allow build wihtout git
+* [33meb9f7e6c[m ROS: add dex retargeter for Sharpa hard teleop (#490)
+* [33m74cf6487[m Harden publish-wheel as the CI gate (#488)
+* [33mef43b379[m docs: Adds device vendor contacts if any
+* [33m663090ba[m Disable AR/VR dropdown on headless (#476)
+* [33mc7054efc[m Fix ROS test (#485)
+* [33mdef27540[m Update Sharpa joint name remapping logic (#484)
+* [33md06147d0[m ROS: add Sharpa retargeter to hand mode (#474)
+* [33m260f7660[m feat(teleop): add latest-result pipelined retargeting (#467)
+* [33mcfa94eb9[m Force VR in headless (#473)
+* [33mc3304625[m docs: Sharpa retargeter reference
+* [33mcf08e867[m Add SharpaHandRetargeter behind the [grounding] extra
+* [33m8bc65ec2[m Bundle V2D robotic_grounding into IsaacTeleop
+* [33m926f1446[m [TeleViz] Add DisplayBackend + WindowBackend + Window smoke test example (#469)
+* [33mf4bce1f3[m Bump version to 1.3
+* [33m208395c7[m [TeleViz] Add QuadLayer + textured-quad pipeline + VizCudaArray (#466)
+* [33m9cd870a0[m ci: Fix test from adb oob
+* [33mcebf6512[m adb: fail-fast --usb-local validation + startup cleanup of stale rules
+* [33m5390b8bd[m adb: refuse to start --usb-local if TURN port is already in use
+* [33m56ae0aad[m adb: bump default WebXR client URL from /client/ to /client/main/
+* [33md34ab9ca[m adb: auto-clear headset cache in --usb-local + lean docstrings / progress
+* [33m6ddb3e8b[m adb: operator-facing UX, per-step validation, multi-device, docs
+* [33mddb5c147[m adb: host preflight + runtime watchdogs (Wi-Fi, coturn)
+* [33m87773acd[m adb: harden device state + per-op recovery
+* [33m4da82211[m [TeleViz] Add televiz basic shaders + DeviceImage CUDA-Vulkan interop (#451)
+* [33ma94d1d85[m fix(webclient): source CLIENT_SDK_VERSION from build env
+* [33m3fe6f0a9[m refactor(webclient/ci): trim explanatory comments and dead defensive code
+* [33ma1ddc1ee[m ci(docs): gate docs/webapp builds on changed paths
+* [33m705afb5d[m fix(webclient): keep build-info overlay sticky when ?showVersion=1
+* [33m47325934[m ci(webclient): publish to versioned /client/<slug>/ + add ?showVersion=1 overlay
+* [33ma939dd15[m release-tag: use the identity of the requester
+* [33m6904f9e2[m ci: automated workflow for release tag
+* [33m3449d6d9[m Add VizSession + VizCompositor + offscreen e2e milestone (#427)
+* [33m147e2305[m Add deprecation warning to run_cloudxr_via_docker.sh
+* [33m674b7b7e[m fix: update Manus SDK root path handling in CMakeLists.txt
+* [33m63240d2a[m Consolidate how we are downloading CloudXR SDK
+* [33mae55ab67[m feat(oob): Configurable local UI port, backend port, and turn server port
+* [33m398fc066[m fix: destroy vk command pool with all vk resources
+* [33mb6ccd202[m Manus plugin: HMD hand tracking, installer, docs, and visualizer
+* [33mb99bf901[m docs: fix docs preview
+* [33m48011b66[m Add docs for mcap record/replay (#424)
+* [33md7d2b5ae[m [TeleViz] Adds LayerBase and RenderTarget (#426)
+* [33mfb3abbe9[m feat(oob): Support USB only local connection
+* [33madd3a087[m Fix MCAP replay corruption at chunk boundaries (#425)
+* [33m57afe82a[m Initial TeleViz scaffold and vulkan core code (#423)
+* [33m3759dcf1[m feat: add menu button for XR controller
+* [33m870490a9[m feat(webclient): Add headless option (#420)
+* [33m876bf7a5[m [Replay] Replay API in TeleopSession (#404)
+* [33m0e9ce12d[m Fix webpack (#419)
+* [33m4ceb5385[m ego4robo release: ego-reconstruction@ea9f774 (#417)
+* [33m833a75b7[m Add web client app profiles (#409)
+* [33m256f76fe[m [Replay] Add replay_deviceio_session (#401)
+* [33m9238c02d[m fix(webclient): Updates react package to address CVE-2026-23869
+* [33m8db38444[m fix: skip publish-wheel correctly
+* [33mde4ce595[m [Replay] Add replay trackers (#402)
+* [33me34eb072[m[33m ([m[1;31morigin/ego4robo/0.0.1[m[33m)[m ci: enable sonarqube scanning on ego4robo/* branches (#411)
+* [33m7a235a35[m [Replay] Add McapTrackerViewers to read mcap file. (#396)
+* [33mc7535fc3[m ego4robo release: 0.0.1 (#408)
+* [33m9532c29a[m fix(webclient): use opaque data channel UUID to route teleop messages (#407)
+* [33m85820cec[m Requires-Python must be the same for all wheels (#405)
+* [33mabbcac81[m fix(proxy): Handles CORS preflight OPTIONS
+* [33m74716d1e[m [Replay] Add latest channel support in schema_tracker. (#389)
+* [33mf51ecbc3[m Add message channel tracker
+* [33m47c119f5[m ego4robo release: 0.0.1 (#400)
+* [33m0592cc91[m Wire up reset signals in stateful retargeters. (#391)
+* [33m3950f25c[m ego4robo release: 0.0.1 (#399)
+* [33md4da6879[m Add body tracking doc (#397)
+* [33m9924f912[m docs: quick guide to build webxr client
+* [33m35449a59[m ROS: Split TeleopSessionConfigs by mode (#395)
+* [33mf91a3207[m feat(web): Expose xrDevice on window for programmatic agent control (#398)
+* [33m05217aca[m feat(oob): Adds USB ADB automation for OOB teleop (#390)
+* [33m0b4700d0[m Create missing file (#377)
+* [33m9d24cd18[m ROS: Publish raw controller commands in teleop mode (#393)
+* [33m6dc83ab2[m enable preview for oak camera (#189)
+* [33m7e3bdae8[m feat(oob): Adds initial oob implementation with metrics (#388)
+* [33m86c5ad79[m ROS: Swap left and right EE in EE topic (#385)
+* [33maf728173[m fix(webclient): Remove restrictive cert validation
+* [33m26588813[m fix(retargeting): DLPack copy order and optional transform tests
+* [33m64480283[m WebXR client localhost bugfix and self-signed cert acceptance feedback (#379)
+* [33md033855c[m Skip pushblish wheel for 3rd parth PR
+* [33m274ca8e4[m ci: move docs deploy into a separate workflow
+* [33mcd903fd6[m Replace ROS test timeout with a readiness poll (#380)
+* [33mc68ccd35[m ROS 2: do a full basis change instead of world-frame change only (#378)
+* [33m18c8e36c[m Add CloudXRLauncher for programmatic runtime lifecycle management (#353)
+* [33m9fd148e9[m Migrate XrTime to monotonic time in devicetracker API
+* [33ma9f4373e[m Rename ROS 2 publisher to node (#374)
+* [33mf420f713[m Add configurable finger joint names to teleop_ros2 publisher (#368)
+* [33m52dd3f47[m Print docker log if docker run of ROS 2 publisher fails (#369)
+* [33m5e6257c2[m ego4robo release: 0.0.1 (#363)
+* [33maac7fb89[m Add support for Python 3.13
+* [33me1846980[m feat[proxy]: Persist the self cert generated by proxy
+* [33m5293367f[m add no cache to camera_streamer build (#354)
+* [33m1ba728ea[m Add CloudXR to ROS pose conversion (#346)
+* [33m80d0dda9[m Place ROS 2 test after CloudXR test (#350)
+* [33ma62b947f[m Run teleop_ros2 in all modes in the teleop-ros2-docker test (#226)
+* [33mcd0515cb[m Use bridge network for test container
+* [33m1904d173[m Remove OXR dependency from public hand-tracker, and define in schema
+* [33m2b203df4[m Add code rabbit configs
+* [33m96362447[m fix oakd reconnection (#349)
+* [33mdc0c48b5[m Hook up GitHub issue sync in actions
+* [33m6c7cfa07[m Python utils to sync GitHub projects to a Google sheet
+* [33mc8012f82[m Decouple camera sender logic to subgraph and add rgb output for oakdw (#341)
+* [33m4d030c78[m Add teleop state transitions
+* [33m5d3a342a[m Remove ROS 2 topic parameters in favor of standard remapping (#343)
+* [33me9c0977b[m Replace manual sccache installation with github action (#337)
+* [33mdbeed210[m fix[client]: Exit WebXR when failed to connect or streaming error
+* [33m8a61d960[m Open feat[client]: Supports show/hide control plane
+* [33m052a0240[m Add custom bt601 full range cuda kernel and fix color conversion (#323)
+* [33mafd981c3[m Fix setuptools warnings, embed README.md in package metadata (#294)
+* [33mce896412[m Add quotations to pip install cmds (#332)
+* [33m4dde48a5[m Make update consistent, remove bool return and throw only on critical error
+* [33m74796ec3[m Make exception handling consistent across examples
+* [33mef5f8780[m Rename individual tracker implementation interfaces to be consistent
+* [33mc77ba990[m Move get_required_extensions to the session level instead of tracker level so that it's an openxr-implementation related detail
+* [33m78838ca2[m Remove unnecessary install targets
+* [33mfcae05f4[m Add GitHub workflow to auto merge main to release/1.2.x
+* [33me8db7b76[m Bump version to 1.2
+* [33ma17e89f5[m Refactor mcap recording
+* [33m5219dd0f[m Switch Kitmaker to use Artifactory (#292)
+* [33m4f6c016e[m Quieter unzip when installing NGC CLI (#263)
+* [33m129524a7[m Fix reconfigure error due to existing venv (#293)
+* [33m764fb282[m Refactor tracker creation pattern
+* [33med953ed5[m docs: fix docs pointer for Isaac Lab 3.0 beta
+* [33m9e815c06[m Bypass body tracker if not supported by the runtime
+* [33m6f0c9256[m Fix oakd stereo and handle disconnection gracefully (#266)
+* [33m6290ddc2[m Clean up trackers
+* [33m1d927792[m Use action context extension for the controller tracker.
+* [33m52d95f68[m fix: ensure 'isaacteleop' is installed from the local dir (#284)
+* [33m05ff6de5[m Add hero image
+* [33m4e71fb75[m Bump version to 1.1
+* [33m4d79a868[m docs: add patchelf installation instructions
+* [33mb2dca273[m docs: add roadmap for future devices
+* [33m2705844f[m docs: more enhancement for 1.0 release
+* [33mdd28233f[m Update CloudXR to 6.1.0 release
+* [33m4ca7c717[m Restore NGC workflow for run_cloudxr_via_docker.sh (#261)
+* [33m35e00971[m Use wget to fetch NGC artifacts for public resources (#260)
+* [33m42a9fba9[m Download CloudXR from the final public NGC
+* [33m3e467d8a[m Adjust polling timeout for Kitmaker release with exponential backoff (#256)
+* [33m63d655d6[m Whitelist docs from nspect OSS scan
+* [33mb05c7eee[m docs: use 1.0.0 as version for pip install
+* [33m6de8b351[m  Fix CloudXR runtime crash from OpenSSL symbol conflict (#254)
+* [33m6dc03be4[m Improve message print out for isaacteleop.cloud
+* [33m06a49884[m Bump to latest checkout, cache, setup-python actions to avoid node warnings (#250)
+* [33m8d1c1ca8[m Adds to accept EULA via flag --accept-eula
+* [33m5c135c85[m Update ROS documentation to match implementation (#248)
+* [33m819800fe[m Use bundled isaacteleop.cloudxr runtime for CI tests (#231)
+* [33madbb92d7[m Publish controller data in full_body mode to support mode transitions (#247)
+* [33m11dfd2f9[m docs: new visuals for ssl cert
+* [33m82043ce9[m Update webxr_client to 6.1.0-rc7
+* [33m64d08f16[m Fix camera streamer reconnection with re-exec (#239)
+* [33mc33d22ce[m Add Teleop ROS optional CycloneDDS dependency (#244)
+* [33mae87d325[m Fix package version (#236)
+* [33me83cf821[m Proxy shows a friendlier page when certificate is accepted
+* [33mdbd7cf55[m Add ssh push command for cam_streamer and expose camera outputs (#241)
+* [33m61fdd77b[m docs: more improvements for quick start
+* [33m7a7c68df[m docs: fix style for dark mode
+* [33m46163b12[m docs: make multi version to work
+* [33mc5c32edc[m ROS2 Teleop Dockerfile nlopt build on arm64 (#237)
+* [33mdc411391[m Fix camera_streamer Docker build on ARM64 (#238)
+* [33me8b682cf[m Add retargeting of the finger joints  (#224)
+* [33m0e60322d[m Fix typops and AI review feedback
+* [33m065cb672[m docs: move detail build references out of getting started
+* [33m80d27555[m docs: Update CSS style for the steps toc
+* [33m7f27b6aa[m Update docs for the wheel quickstart
+* [33m5a893854[m Remove Isaac OS reference for now
+* [33m4e262761[m docs: remove duplicated content from README.md
+* [33m3483c467[m docs: quick start
+* [33mf7a8f92e[m docs: teleop session
+* [33m446b23dc[m docs: device tracker
+* [33m5fc9b3aa[m Inhance retargeters docs
+* [33m4cd498d7[m schemeio: Stop install README.md
+* [33m35dcfbf5[m docs: device and ecosystem
+* [33m9946de95[m docs: update css style for inline code
+* [33med38d9e3[m docs: add utils to link source code from GitHub
+* [33mae447c73[m docs: open external links in new tabs
+* [33m266549f6[m cloudxr-env-config: Remove user home
+* [33mf08ee74a[m Improve how to handle environment var
+* [33mea0c63f0[m Simplify run_cloudxr.sh
+* [33m7b2b8133[m Add process management for CXR runtime and wss
+* [33mfe3249b4[m run_cloudxr.sh: do not build or install isaacteleop
+* [33m1fefedea[m Add regargeter timing
+* [33mbcaccabb[m Update webxr_client to 6.1.0-rc6
+* [33mf696eb5d[m Add the ability to publish to the TF Tree for the left and right wrist (#223)
+* [33m904f15b7[m Introduce ROS teleop mode (#225)
+* [33mbed12892[m Add directions for hand tracking (#220)
+* [33ma524d649[m Use controller aim pose if hand tracking is not available (#222)
+* [33mcf8558b1[m Pre-install heavy Python dependencies in the ROS docker (#221)
+* [33m1451187e[m Pin uv version for more reproducible builds and reduced GH API usage (#219)
+* [33mc85c11c7[m Update readme to reference Docker setup, not the now-default wheel setup (#218)
+* [33md161a88e[m CloudXR web app dockerfile npm install fix (#216)
+* [33maa65ed30[m Add distance threshold for camera plane repositioning (#217)
+* [33mbbd5a529[m Add Kitmaker integration (#172)
+* [33m3922b73b[m upgrade to 2.31 to resolve a soft-brick state (#212)
+* [33ma5202291[m Relax nlopt version for X86
+* [33m882ae3bd[m Promote run_cloudxr_via_wheel.sh to run_cloudxr.sh
+* [33mae0d9b6e[m Rename run_cloudxr.sh to run_cloudxr_via_docker.sh
+* [33mb6e490af[m Remove the temporary full body sample
+* [33mcf0aff80[m Moving retargters under src/ (#206)
+* [33m754ce3bf[m hotfix: runtime sdk build
+* [33mb0648f27[m Update the main LICENSE.md file
+* [33m4c8138f1[m Add concurrency setting for Windows workflow (#207)
+* [33m61e0ab76[m Update CXR runtime to 6.1.0-rc2
+* [33m1f118668[m New holoscan based camera streamer sample app (#187)
+* [33m658cce3c[m docs: minor tweaks based on AI feedback
+* [33ma17dcc09[m docs: add copy button
+* [33m3d64bca3[m Replace BUILD.md with build_from_source doc
+* [33m61c36d5d[m Restructure docs for public release
+* [33mb1736286[m Add docs for license
+* [33mcb0f4004[m docs: use smaller font for code blocks
+* [33m6561a6c6[m Apply code review fixes to lossless schema recording
+* [33m58cc33d4[m Add lossless schema recording for tensor devices
+* [33m94f750d1[m Add runtime and wss proxy script (#199)
+* [33m503cc62e[m Add wheel repair step for Release builds (#196)
+* [33mc62acde1[m Move NGC_TELEOP_CORE_GITHUB_SERVICE_KEY out of dev environment (#202)
+* [33meda7bbcc[m Improve documentation style
+* [33md2007cfe[m Update README.md for Python and ARM
+* [33m57962740[m Update webxr_client to 6.1.0-rc5
+* [33m2104f7ea[m Add pid suffix to prevent filename conflict (#197)
+* [33m3dd2f876[m Update Runtime to 6.1.0-rc1
+* [33m6ac47568[m Update the timestamp with local and device clock
+* [33m1c481d00[m Encapsulate publisher logic in a ROS 2 node (#188)
+* [33me499ef98[m enable build oak for github ci (#186)
+* [33meedaa3ee[m Create tracked types with optional data to handle inactive input sources
+* [33m8e31a16f[m Fix stubgen caching
+* [33m6d2df82c[m Make head pose optional in the retargeter source
+* [33m0b024ee4[m Symlink Apache license to the root
+* [33m18a034f6[m Updates to use CloudXR.js 6.1.0-rc4
+* [33ma818fd65[m Add optional values to the retargeter system
+* [33m63bd763f[m Build teleop web app and publish to github page
+* [33m25a923c7[m Make the runtime SDK bundle optional
+* [33ma7ee0003[m teleop_ros2: Add support for both Humble and Jazzy (#178)
+* [33m13f1b937[m fix the schema writer in mcap for oak (#182)
+* [33m7242ce8f[m Add full body tracking support to teleop_ros2 RA (#171)
+* [33m1968c0e9[m Add a mcap support for the per stream metadata (#170)
+* [33m73ee7ad4[m Pre-install Python dependencies so uv run doesn't download at every launch (#179)
+* [33m6f76b7a4[m Enable coderabbit auto review
+* [33mfaa55207[m Publish doc preview link to workflow step summary (#161)
+* [33m34464436[m Add a flag to only build ROS2 RA (#174)
+* [33m756dc967[m Fix multiple controller trackers using temporary workaround
+* [33mad91caf5[m Only bundle CloudXR runtime for Linux
+* [33m04da069f[m Pull CloudXR SDK during build
+* [33ma28087dd[m Bundle CloudXR runtime into TeleopCore
+* [33me68fcd51[m Add concurrency settings to cancel in-progress PR runs (#176)
+* [33m7f551df2[m Create SchemaRecord wrapper types for all schemas
+* [33m1b9a7b2b[m Make camera tracker use multiple channels
+* [33md915a5a0[m Multi-channel recording support for hand and controller trackers
+* [33me15384f1[m Add ROS2 RA (#121)
+* [33mb7dfa9fd[m Enhance error handling and validation in scripts (#155)
+* [33m0c556fff[m Implement foot pedal retargeter
+* [33m4ee6123f[m Update docs workflow
+* [33md71f65d8[m Multi stream and sensor check for oak camera (#152)
+* [33m31fa3fc1[m Remove unused cloudxr_image_ops.sh script (#163)
+* [33m053b3bef[m Allow setting gpu index
+* [33m8defda4d[m Use numpy>=1.22.2 to deal with CVE-2021-41495
+* [33me8968ac7[m Add OSS docs per NVIDIA PLC process
+* [33m7f44ed12[m Update the Apache-2.0 text with the more human readable version
+* [33md820c452[m Skip copyright year check in pre-commit doc
+* [33m15f6c783[m Updates CXR.js Teleop client to 6.1.0-rc3 (#151)
+* [33m46c7ac0a[m Build debug on main to keep caches warm (#148)
+* [33ma77ce4d5[m Enable testing on arm64 architecture for CloudXR in CI workflow (#150)
+* [33m54ac38fe[m Bump artifact actions to latest (#147)
+* [33m0e666911[m Combine docs publish step for PR and main
+* [33m97b7dd9f[m Fix docs publish path
+* [33m24e4d837[m docs.yaml: narrow down permissions
+* [33mfac9f5dd[m Consolidate repo and branch name check
+* [33m0b807c1f[m Use multi version docs
+* [33me32c5a7a[m Add a github workflow to manually remove all previews
+* [33maac0d8a6[m Bootstrap the docs page
+* [33mca338657[m Use CloudXR Runtime SDK and Dockerfile (#143)
+* [33m9d3c36dd[m Corrects port requirements
+* [33meeb7ddb4[m Fix script that should not assume docker compose exists
+* [33mddd64063[m Fix lint
+* [33m4323cb8a[m Updates SDK version and remove whitelisting
+* [33meb6589d0[m Update webxr_client (9b0819b8)
+* [33m39305dec[m More webapp tweak
+* [33m059e7f04[m Fix licenses
+* [33mb570f17e[m License checker: cover cmake and docker files
+* [33mb837cb9d[m Add a small script to check copyright year
+* [33md131c0a4[m Setup reuse precommit
+* [33m1b7f7143[m Add license source files for MIT and BSL
+* [33m4e3aafad[m fix joystick input ordering in controller source (#140)
+* [33mafbfdc59[m Batch fix precommit checks
+* [33m05b4b1bd[m Document pre-commit checks
+* [33mda66f0bf[m Set up ruff pre-commit
+* [33m042a445f[m Remove unused tensor.fbs
+* [33m618f5127[m Enable ARM builds (#136)
+* [33m13f46c9b[m Fix quat ordering in dex retargeting (#139)
+* [33m6244b928[m Adding tunable params to se3 retargeter (#137)
+* [33mb251592e[m update readme for camera (#135)
+* [33mfe5f5579[m Enable external inputs in TeleopSession
+* [33mc71b9e6f[m Handle numpy ABI to support both 1.x and 2.x
+* [33ma89169c1[m Create a parameter collection_id to the plugin (#128)
+* [33m14743607[m Remove deduplication of trackers. Currently, if we de-dup, the trackers that we don't initialize don't work anyway
+* [33m8d4385ef[m Relax Python dependencies for retargeters
+* [33m1e409525[m Refactor the oak-d plugin (#110)
+* [33m93ef4ea4[m doc update: venv_isaacteleop
+* [33m465c67d4[m Fixes quat ordering w.r.t. retargeting (#113)
+* [33ma426d6f2[m Add transform utilities, TransformMatrix type, and .transformed() methods
+* [33mfc779ac4[m Handle foot pedal device hot plug
+* [33m8db8ab88[m Implement foot pedal device to read from Linux joystick API
+* [33md5aaf407[m Update document to specify clang-format-14
+* [33mfeecb834[m Improve the webapp development experience
+* [33m9b3d09ee[m Harden error handling during SDK download
+* [33mf8423662[m Refactor IDeviceIOSource: add poll_tracker(), fix class hierarchy
+* [33mfeb479fe[m Move [tool.uv] config to CMake install step
+* [33m3d416288[m Hook up the xdev_list test into CI
+* [33m57075d0d[m Restructure to native_openxr
+* [33me69e85e9[m Add xdev examples
+* [33m744c497b[m Add an option to load CloudXR SDK from private NGC bucket
+* [33md0ce322d[m Tweak how we build WebXR client
+* [33mfdfbc7b5[m Import Isaac WebXR client from CloudXR.js
+* [33m04dae6fc[m add plugin_args support to plugin_manager (#112)
+* [33m3e1af67c[m Ignore uv.lock files
+* [33ma61389d2[m Remove old CloudXR.js sample containers
+* [33m8cd4066c[m Bump VERSION to 1.0.x
+* [33m1b22b05a[m oxr_funcs: add inline utils to load ext functions
+* [33md58fcd90[m Use mutable array from flatbuffer
+* [33mea24b877[m Add FullBodyTrackerPico for PICO XR body tracking
+* [33m377edd1e[m Fix manus plugin build
+* [33ma05f2ef0[m Remove all uv.lock files
+* [33m4b5b5e60[m Specify UV Python version in Dockerfile.test
+* [33ma3d7d28a[m Remove unnecessary README sections
+* [33mbee30427[m Align numpy dependency to 1.22 or newer
+* [33mc8acc613[m Use schema_pusher to push frame metadata from plugin and read from device io (#104)
+* [33m1f886d7d[m Adding support for passing external OpenXR handles to Teleop Session (#94)
+* [33mec80b4df[m download_cloudxr_sdk: also support local tarball
+* [33m215ab5fa[m Use Ubuntu-22.04 during build-ubuntu
+* [33m6c42522b[m Use OpenXRSession ctor instead of static Create (#99)
+* [33m9884ebe8[m Enhance get_home_dir
+* [33mc0d3bf52[m Set `--ignore-scripts` during npm install
+* [33mca3fb80f[m Tidy up HAProxy Dockerfile
+* [33m6c1541c3[m Cleanup win32-specific ifdefs (#96)
+* [33m829fc32a[m Add exception handling to main (#95)
+* [33m663c276c[m Implement SchemaPusher & Tracker on top of Generic Tensor Device (#73)
+* [33m2a73ba4d[m Rename to Isaac Teleop (#93)
+* [33m2760d341[m Build wheels for multiple Python versions in CI (#89)
+* [33ma21ed0b8[m Update issue templates
+* [33m865b33e4[m Add data schema for Pico full body tracking
+* [33m7f690d8b[m PEP 440 versioning for alpha, rc, dev, local and final releases (#87)
+* [33mf8b79438[m Add generic per-frame metadata in camera.fbs (#88)
+* [33m11d1e09f[m Use git commit count in versioning (#83)
+* [33mbdacc38b[m Allow Python v3.12 (#82)
+* [33m324350ae[m Boost up the build time with caching on .hunter (#85)
+* [33m997ac609[m Support creating  OpenXRSessionHandles in Python (#81)
+* [33mb4aecc3b[m Improve Isaac Teleop documents
+* [33m2349987a[m Streamline CloudXR Docker container setup
+* [33mf35c70b4[m Add device output for Generic3AxisPedalOutput
+* [33m3e137dfb[m Add publish-wheel job to GitHub Actions for tagging releases (#70)
+* [33md6d73e3d[m Improve CMake compatibility for DepthAI
+* [33m2d40fcbb[m Switch the default size to match the camera resolution. (#74)
+* [33m9317223e[m Remove internal references (#72)
+* [33m555fddc0[m Rwiltz/port retargetrs from lab (#49)
+* [33m40a6a845[m Define Locomotion schema and bindings
+* [33m4f9b8f1c[m Add body tracking testbed for Pico WebXR body tracking extension  (#51)
+* [33md6014810[m feat: Create a generic Camera Device Plugin interface and add support oak-d (#60)
+* [33m5812b0eb[m Add support for Python 3.10
+* [33mf30fb6f5[m Remove ctor definitions from OpenXRSessionHandles struct (#67)
+* [33m8bbda520[m Add devcontainer configuration for Isaac Teleop (#66)
+* [33m29b6c661[m Enable NV_CXR_ENABLE_TENSOR_DATA
+* [33mddca0f23[m Add CXR tensor extension headers to TeleopCore
+* [33mb655a7af[m Cleanup: Remove unnecessary CMake checks and README sections for building examples (#65)
+* [33m9265c7e9[m UPdate CXR runtime to cloudxr-runtime:6.1.0-pid4
+* [33m0a8ec6a5[m Fix: use get_required_extensions
+* [33m0ea71bdb[m Better document in run_tests_with_cloudxr.sh
+* [33m3677aa62[m DeviceIOSession: Rate-limit warnings to avoid log spam
+* [33mc420800a[m Device Plugin: reuse controller from deviceio
+* [33m63a4ef25[m GitHub CI: Being able to run native tests as well
+* [33mf02c67d4[m Reuse the same core::OpenXRSession in plugins
+* [33mfe9eb4c6[m Move openxr math helper to oxr_utils
+* [33m0bf3cc8b[m Use TELEOPCORE_DISABLE_CXR_ENV_CHECKS to diable env check
+* [33m5a78514c[m Fail early on missing environment
+* [33m415014c1[m Enhance CloudXR env setup
+* [33m8c357422[m Use NV_CXR_RUNTIME_DIR instead of XDG_RUNTIME_DIR
+* [33ma84a87d9[m oxr_session: Ensure OpenXR env variables are set
+* [33m1eabd2a2[m Update to CloudXR Runtime 6.1.0-pid3
+* [33m8ef2556b[m Force runtime to use Quest3 as device profile
+* [33mce2330cd[m Enhance README.md for settings up CXR Runtime
+* [33mfdc6034c[m Migrate CloudXR JS SDK from manual PID download to NGC CLI
+* [33m0be17b55[m Consolidate VERSION file
+* [33m20168a9a[m HOT FIX: Patch CloudXR runtime to 1b2d2486-webrtc
+* [33mf008833f[m Use GPU runner on GitHub
+* [33m2970b39a[m Add test-cloudxr workflow to build-ubuntu.yml
+* [33mb91d2221[m Add Docker-based test fixture
+* [33m13780727[m Teleop utils for easy building of teleop apps.
+* [33mcf8878db[m update numpy version to 2.4.0
+* [33mcc5ed0b4[m Add a workflow to pull CloudXR runtime in a dev environment
+* [33mfa0d07b9[m Make loading CloudXR images more flexible
+* [33mef4054f6[m Add retargeter tuning UI
+* [33mb93608fe[m Use CloudXR runtime 6.1.0 rc2 build
+* [33me50d4ee0[m Fix typo in load_cloudxr_images.sh
+* [33m8c340777[m deviceio: rename files to be snake_case
+* [33m5ea83e1f[m LeRobot: write dataset relative to the recorder.py
+* [33m902b6f60[m Fix LeRobot recorder
+* [33m9a139255[m add sanitizers-cmake to make OpenXR SDK happy (#43)
+* [33mabc958e8[m Add source nodes
+* [33mdd67d591[m Add retargeter interface
+* [33m889d8788[m Cmake cleanup (#40)
+* [33m745c7f7f[m feat: add mcap_recorder and integrate it to deviceio_session. (#31)
+* [33m984a7460[m Add Tensor and TensorGroup classes with comprehensive tests
+* [33m65b668b3[m Retrieve trackers Impl from session where it is stored (#34)
+* [33m11e2a328[m Define tensor types for retargeting engine IO
+* [33m4d80da2f[m[33m ([m[1;31morigin/lin/hand_retargeting[m[33m)[m Remove is_initialized() method from tracker interfaces and implementations (#33)
+* [33m87650bf8[m Add timestamps for device, and make controller tracker use the flatbuffer schema
+* [33m1ff96990[m Add ccache support for Ubuntu and sccache for Windows builds (#29)
+* [33m4adc91aa[m[33m ([m[1;33mtag: [m[1;33m0.2.0[m[33m, [m[1;31morigin/release/0.2[m[33m)[m Move python dependencies into requirements.txt
+* [33me94dfc39[m Harden the way we package Python file
+* [33mc4f7ac9a[m Use clang-format-14
+* [33mc0f19e16[m Add clang-format enforcement for Linux builds (#24)
+* [33mcdf183b9[m Run clang-format (#23)
+* [33me71ce068[m Improve README file (#22)
+* [33m1ce47d7c[m Add a LeRobot example (#2)
+* [33m98aa4a35[m Clean up xrio session API
+* [33mc1af4853[m Create manus plugin (#14)
+* [33m93998040[m Avoid exceeding CI usage limits
+* [33me59d73b7[m Bump to C++20 to allow using designated initializers
+* [33m0afc3405[m Replace OpenXRHandle with std::unique_ptr
+* [33me9113ae7[m Use head and hand schema in XRIO (#18)
+* [33m23ad50fd[m Add schema for head & hand pose (#17)
+* [33m1d05ada0[m RAII for xr core funcs struct (#19)
+* [33m5e969831[m Add controller tracker
+* [33m7ba8c930[m Add pybind stub for native bindings (#15)
+* [33m264923f2[m Add Python binding for the schemas (#13)
+* [33m074ccd0b[m Add pose schema (#12)
+* [33m00a0146d[m Add tensor message (#10)
+* [33m2592bc73[m Use mainline for yaml-cpp (#11)
+* [33me8d02fc4[m Add cam streaming standalone example (#6)
+* [33m085ee559[m Switch from submodule to fetchcontent
+* [33ma5c7d20f[m Rename the namespace from oxr to core
+* [33m47803c0a[m Monitor plugin crash and throw exception (#4)
+* [33ma6b1b30f[m Add plugin manager API (#1)
+* [33m6f182f4f[m CloudXR container: enable push device (#3)
+* [33mf50238e7[m Fix python stuff so it never discovers the system cmake
+* [33m0598c848[m Add hand controller swap example
+* [33mef05d393[m Run nginx with non-root user
+* [33m0c93f436[m Fix permissions for HAProxy configuration template
+* [33m245b07fa[m[33m ([m[1;33mtag: [m[1;33m0.1.0[m[33m, [m[1;31morigin/release/0.1[m[33m)[m Initial commit for Isaac Teleop Core 0.1.0
